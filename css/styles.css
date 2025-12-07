@@ -1,0 +1,604 @@
+html{
+    box-sizing: border-box;
+}
+
+*, *:before , *:after {
+    box-sizing: inherit;
+}
+
+img {
+    max-width:100%;
+}
+
+
+/* reset css*/ 
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+    font-family: "seravek-web", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* fonts */
+
+.ExtraLight {
+    font-family: "seravek-web", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+    color: #684549;
+    margin-bottom: 20px;
+    font-size: 49.5pt;
+}
+
+.ExtraLight:hover{
+    font-family: "seravek-web", sans-serif;
+    font-weight: 200;
+    font-style: italic;
+}
+
+.ExtraLightItalic{
+    font-family: "seravek-web", sans-serif;
+    font-weight: 200;
+    font-style: italic;
+}
+
+.Light{
+    font-family: "seravek-web", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+        color: #684549;
+    margin-bottom: 20px;
+    font-size: 49.5pt;
+}
+
+.Light:hover{
+    font-family: "seravek-web", sans-serif;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.LightItalic {
+    font-family: "seravek-web", sans-serif;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.Regular {
+    font-family: "seravek-web", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #684549;
+    margin-bottom: 20px;
+    font-size: 49.5pt;
+}
+
+.Regular:hover{
+    font-family: "seravek-web", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.RegularItalic {
+    font-family: "seravek-web", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.Medium {
+    font-family: "seravek-web", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+        color: #684549;
+    margin-bottom: 20px;
+    font-size: 49.5pt;
+}
+
+.Medium:hover{
+    font-family: "seravek-web", sans-serif;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.MediumItalic {
+    font-family: "seravek-web", sans-serif;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.Bold{
+    font-family: "seravek-web", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+        color: #684549;
+    margin-bottom: 20px;
+    font-size: 49.5pt;
+}
+
+.Bold:hover{
+  font-family: "seravek-web", sans-serif;
+    font-weight: 700;
+    font-style: italic;  
+}
+
+.Bold2{
+    font-family: "seravek-web", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+        color: #684549;
+    margin-bottom: 40px;
+    font-size: 49.5pt;
+}
+
+.Bold2:hover{
+  font-family: "seravek-web", sans-serif;
+    font-weight: 700;
+    font-style: italic;  
+}
+
+.BoldItalic{
+    font-family: "seravek-web", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+/* navbar */
+
+#navbar {
+    position: sticky;
+    top: 0;
+    overflow: hidden;
+ /*   background-color: #edd7bf; */
+}
+
+#navbar a {
+    float:none;
+    color:#76967b;
+    text-align: center;
+    padding: 50px 0 0 0;
+    text-decoration: none;
+    font-size: 20pt;
+    font-family: "seravek-web", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+#navbar a:hover {
+    color:#416141;
+}
+
+.wave {
+  --size: 50px;
+  --m: 0.5;
+  --p: calc(var(--m)*var(--size));
+  --R: calc(var(--size)*sqrt(var(--m)*var(--m) + 1));
+
+  mask:
+    radial-gradient(var(--R) at 50% calc(100% - (var(--size) + var(--p))), #000 99%, #0000 101%)
+      calc(50% - 2 * var(--size)) 0/calc(4 * var(--size)) 100%,
+    radial-gradient(var(--R) at 50% calc(100% + var(--p)), #0000 99%, #000 101%) 
+      50% calc(100% - var(--size)) / calc(4 * var(--size)) 100% repeat-x;
+  background: #edd7bf;
+  height: 150px;
+}
+
+.wavebottom {
+     --size: 50px;
+  --R: calc(var(--size)*1.28);
+
+  -webkit-mask:
+    radial-gradient(var(--R) at 50% calc(1.8*var(--size)),#000 99%,#0000 101%) 
+      calc(50% - 2*var(--size)) 0/calc(4*var(--size)) 100%,
+    radial-gradient(var(--R) at 50% calc(-.8*var(--size)),#0000 99%,#000 101%) 
+      50% var(--size)/calc(4*var(--size)) 100% repeat-x;
+    background: #76967b;
+    height: 200px;
+}
+
+.nav{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-gap: 15px;
+    background-color: #edd7bf;
+}
+
+body {
+    width: 100%;
+    height: 50px;
+    background-color: #edd7bf;
+    background-image:
+      linear-gradient(45deg, #76967b 25%, transparent 25%), 
+      linear-gradient(135deg, #76967b 25%, transparent 25%),
+      linear-gradient(45deg, transparent 75%, #76967b 75%),
+      linear-gradient(135deg, transparent 75%, #76967b 75%);
+    background-size:50px 50px; /* Must be a square */
+    background-position:0 0, 25px 0, 25px -25px, 0px 25px; /*Must be half of one side of the square */
+}
+
+.inside {
+    background-color: white;
+    max-width: 800px;
+    margin: 0 auto;
+    padding:70px;
+}
+
+
+.about {
+    color: #684549;
+    margin-bottom: 10px;
+}
+
+
+.sub{ 
+    background-color: #cf8a91;
+    color:#edd7bf;
+    font-size: 25pt;
+    max-width: 100%;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.title { 
+    background-color: #cf8a91;
+    color:#416141;
+    font-size: 125pt;
+    max-width: 100%;
+    text-align: center;
+    font-family: "seravek-web", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.footer {
+    position: relative;
+    top: 100px;
+    max-width: 700px;
+    margin: 0 10% 0 10%;
+}
+
+.where {
+    color: #edd7bf;
+    margin-bottom: 10px;
+    font-size: 20px;
+    font-family: "seravek-web", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.link {
+   color: #416141; 
+   text-decoration: none;
+}
+
+.link:hover {
+    color:#edd7bf;
+    text-decoration: underline;
+}
+
+ul {
+    list-style-type: none;
+}
+
+/* .chara {
+    color: #684549;
+    margin-bottom: 20px;
+    font-size: 49.5pt;
+} */
+
+/* .chara:hover {
+    font-family: "seravek-web", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+} */
+
+.hover{
+    color: #416141;
+    margin-bottom: 30px;
+    font-size: 30pt;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-gap: 20px;
+    grid-template-rows: auto;
+}
+
+.gnarly {
+   color:#684549;
+    font-size: 10pt;
+}
+
+.espresso {
+    color:#cf8a91;
+    font-size: 35pt;
+    grid-column: span 2;
+    grid-row: span 3;
+}
+
+.coffee{
+    color:#416141;
+    font-size: 20pt;
+}
+
+strong{
+    font-family: "seravek-web", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color:#76967b
+}
+
+.line1{
+    font-family: "seravek-web", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+}
+
+.line2{
+    font-family: "seravek-web", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.line3{
+     font-family: "seravek-web", sans-serif;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.experiment{
+   background-color: #edf2ee;
+    max-width: 800px;
+    margin: 0 auto;
+    padding:70px 20px 300px 20px;
+    overflow: hidden;
+    position: relative;
+}
+
+
+.display{
+    background-color: #f9f0f1;
+    max-width: 800px;
+    margin: 0 auto;
+    padding:70px 20px 0px 20px;
+}
+
+.muffin {
+    font-family: "seravek-web", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+    color:#416141;
+    font-size:86pt;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.muffin2{
+    font-family: "seravek-web", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color:#a1b8a6;
+    font-size:150pt;
+    text-align: center;
+    position:relative;
+    bottom:195px;
+    z-index:1;
+}
+
+.muffins{
+   height: 225px;
+   overflow: hidden;
+}
+
+.cookies{
+    font-family: "seravek-web", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color:#cf8a91;
+    font-size:100pt;
+    text-align: center;
+    background: -webkit-linear-gradient(left,#cf8a91, #f9f0f1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    position: relative;
+    top: -60px;
+}
+
+.pastry{
+    color:#684549;
+    font-size:190pt;
+    transform: rotate(15deg);
+    position: relative;
+    top: -60px;
+}
+
+.cupcake{
+    font-family: "seravek-web", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+    font-size: 90pt;
+    color: #416141;
+    position: relative;
+    top: -110px;
+}
+
+.cake{
+    color:#edd7bf;
+    font-size:190pt;
+    height: 240px;
+    overflow: hidden;
+    position: relative;
+    top: -150px;
+    left: 100px;
+}
+
+
+@keyframes tilt-shaking {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(5deg); }
+  50% { transform: rotate(0eg); }
+  75% { transform: rotate(-5deg); }
+  100% { transform: rotate(0deg); }
+}
+
+span {
+  display: inline-block;
+}
+
+.matcha {
+    animation: tilt-shaking 0.8s infinite;
+    font-family: "seravek-web", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    color:#416141; 
+    font-size: 150pt;
+    text-align: center;
+}
+
+@keyframes bounceIn {
+	0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+	40% {
+    transform: translateY(-30px);
+  }
+	60% {
+    transform: translateY(-15px);
+  }
+}
+
+.boba{
+  animation: bounceIn 1.5s infinite .5s;
+  margin: 10px 0px;
+  color:#cf8a91;
+  font-family: "seravek-web", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 160px;
+  text-align: center;
+}
+
+@keyframes fly {
+    100% {
+        transform: translate(0, 0);
+    }
+    0% {
+        transform: translate(-100%, 0);
+    }
+}
+
+.latte{
+    margin: 0 auto;
+  white-space: nowrap;
+  overflow: hidden;
+  position: absolute;
+    display: inline-block;
+  animation: fly 15s linear infinite;
+  color:#684549;
+  font-size: 200px;
+}
+
+.headingel{
+    color:#cf8a91;
+    font-size: 30px;
+    font-family: "seravek-web", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.headingl{
+    color:#cf8a91;
+    font-size: 30px;
+    font-family: "seravek-web", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.headingr{
+    color:#cf8a91;
+    font-size: 30px;
+    font-family: "seravek-web", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.headingm{
+    color:#cf8a91;
+    font-size: 30px;
+    font-family: "seravek-web", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.headingb{
+    color:#cf8a91;
+    font-size: 30px;
+    font-family: "seravek-web", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.arrow{
+   overflow: hidden;
+}
+
+.top{
+    position:fixed;
+    bottom: 41px;
+    right: 47.8px;
+    height: 40px;
+    width: 40px;
+    color:#edf2ee;
+    font-size: 30px;
+    font-family: "seravek-web", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    transform: rotate(90deg);
+    text-decoration: none;
+    z-index: 2;
+}
+
+.circle{
+    position:fixed;
+    bottom: 50px;
+    right: 50px;
+    height: 40px;
+    width: 40px;
+      background-color: #cf8a91;
+      border-radius: 50%;
+    z-index: 1;
+}
+
+html{
+    scroll-behavior: smooth;
+
+}
+
